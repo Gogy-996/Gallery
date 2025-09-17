@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galerija</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h2 {
+      margin-bottom: 10px; 
+      font-weight: bold;
+    }
+
+    p {
+      max-width: 700px;
+      margin: 0 auto 30px auto;
+      line-height: 1.6;
+    }
+
+    .gallery {
+      display: grid; 
+      flex-wrap: wrap; 
+      justify-content: center;
+      grid-template-columns: repeat(5, 2fr);
+      gap: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .card {
+      background: blue;
+      padding: 10px;
+      border-radius: 8px;
+      transition: transform 0.2s; 
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%; 
+      height: 150px; 
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    .card h3 {
+      margin-top: 8px;
+      font-size: 16px; 
+      color: white;
+    } 
+
+    /*Desktop prikaz (max sirina 1280px) */  
+
+    @media (max-width: 1024px) {
+      .gallery {
+        grid-template-columns: repeat(5,2fr);
+      }
+    }
+
+   
+
+    /* Tablet prikaz (max širina 768px) */
+    @media (max-width: 768px) {
+      .gallery {
+        grid-template-columns: repeat(3, 4fr);
+      }
+    }
+
+    /* Mobilni prikaz (max širina 480px) */
+    @media (max-width: 480px) {
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h2>My gallery</h2>
+  <div class="gallery">
+    <div class="card">
+      <img src="Big-Pike-RiverJihlava.png" alt="Slika 1">
+      <h3>Big pike from small river</h3>
+    </div>
+    <div class="card">
+      <img src="BigPikeRiverDyje.png" alt="Slika 2">
+      <h3>Big pike from river Dyje</h3>
+    </div>
+    <div class="card">
+      <img src="PikeRiverJihlava3.png" alt="Slika 3">
+      <h3>Pike from river Jihlava</h3>
+    </div>
+    <div class="card">
+      <img src="LittlePikeJihlava.png" alt="Slika 4">
+      <h3>Little pike from river Jihlava</h3>
+    </div>
+    <div class="card">
+      <img src="Pike-River-Dyje2.png" alt="Slika 5">
+      <h3>Big pike from river Dyje</h3>
+    </div>
+    <div class="card">
+      <img src="Pike-RiverDyje.png" alt="Slika 6">
+      <h3>Pike from river Dyje</h3>
+    </div>
+    <div class="card">
+      <img src="Pike-RiverJihlava.png" alt="Slika 7">
+      <h3>Pike from river Jihlava</h3>
+    </div>
+    <div class="card">
+      <img src="PikeRiverJihlava2.png" alt="Slika 8">
+      <h3>Pike from river Jihlava</h3>
+    </div>  
+    <div class="card"> 
+      <img src="RiverDyje.png" alt="Slika 9"> 
+      <h3>River Dyje</h3> 
+    </div> 
+    <div class="card"> 
+      <img src="RiverDyje2.png" alt="Slka 10"> 
+      <h3>River Dyje</h3>
+    </div>
+
+  </div>
+
+  <p>
+    I want to present you my little gallery of spin fishing in Czech Republic. These are photos of my the best catches . 
+  </p>
+
+</body>
+</html>
